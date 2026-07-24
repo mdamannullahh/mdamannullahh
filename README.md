@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Md Amanullah
+# 👋 Hi, I'm Md Amannullah
 
 ### 🚀 Founder of Moti Group | Full-Stack Developer | AI Product Builder
 
